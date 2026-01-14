@@ -1,0 +1,24 @@
+{
+  "defaultEnv": "QA",
+  
+  "environment": {
+    "QA": {
+      "baseUrl": "https://qa-amezon.com",
+      "username": "TestUser",
+      "password": "Test123"
+    },
+	
+    "Stage": {
+      "baseUrl": "https://stage-amezon.com",
+      "username": "TestUserStage",
+      "password": "Test123"
+    },
+	
+    "Prod": {
+      "baseUrl": "https://www.amezon.com",
+      "username": "Admin",
+      "password": "Test123"
+    }
+  }
+}
+
